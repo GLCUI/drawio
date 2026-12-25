@@ -1,0 +1,92 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram id="elec-load-forecast-flow" name="负荷预测任务流程图">
+    <mxGraphModel dx="3480" dy="2028" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S5L19QR5KglsOhne5cMk-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="历史负荷与时间信息输入" vertex="1">
+          <mxGeometry height="70" width="190" x="163.003333333334" y="476.996666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="数据检查与缩放" vertex="1">
+          <mxGeometry height="70" width="190" x="403.003333333334" y="476.996666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="滑动窗口与数据划分" vertex="1">
+          <mxGeometry height="70" width="210" x="643.003333333334" y="476.996666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="训练数据" vertex="1">
+          <mxGeometry height="65" width="170" x="923.003333333334" y="326.996666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="量子模型训练" vertex="1">
+          <mxGeometry height="70" width="190" x="1163.003333333334" y="256.996666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="经典基线训练" vertex="1">
+          <mxGeometry height="70" width="190" x="1163.003333333334" y="376.996666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="确定并冻结模型" vertex="1">
+          <mxGeometry height="70" width="190" x="1403.003333333334" y="316.996666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="测试数据&#xa;仅用于最终推理与评估" vertex="1">
+          <mxGeometry height="75" width="190" x="917.003333333334" y="648.996666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="测试集推理" vertex="1">
+          <mxGeometry height="70" width="190" x="1165.003333333334" y="651.496666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="误差指标与曲线对比" vertex="1">
+          <mxGeometry height="70" width="210" x="1405.003333333334" y="651.496666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=SimSun;fontSize=14;align=center;verticalAlign=middle;" value="结果归档" vertex="1">
+          <mxGeometry height="70" width="170" x="1665.003333333334" y="651.496666666667" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-13" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="S5L19QR5KglsOhne5cMk-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-14" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="S5L19QR5KglsOhne5cMk-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-15" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontFamily=SimSun;fontSize=12;" target="S5L19QR5KglsOhne5cMk-5" value="训练数据">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-16" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontFamily=SimSun;fontSize=12;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="S5L19QR5KglsOhne5cMk-9" value="测试数据">
+          <mxGeometry relative="1" x="0.5125" y="-14" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1005.9000000000001" y="529.5" />
+            </Array>
+            <mxPoint x="857.0033330000001" y="527.9966669999999" as="sourcePoint" />
+            <mxPoint x="1134" y="651.4966669999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-17" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="S5L19QR5KglsOhne5cMk-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-18" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="S5L19QR5KglsOhne5cMk-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-19" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="S5L19QR5KglsOhne5cMk-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-20" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="S5L19QR5KglsOhne5cMk-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-21" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="S5L19QR5KglsOhne5cMk-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-22" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontFamily=SimSun;fontSize=12;" target="S5L19QR5KglsOhne5cMk-10" value="冻结后的模型">
+          <mxGeometry relative="1" x="-0.395" y="-4" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1498" y="626.8" />
+              <mxPoint x="1260" y="626.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-23" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="S5L19QR5KglsOhne5cMk-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="S5L19QR5KglsOhne5cMk-24" edge="1" parent="1" source="S5L19QR5KglsOhne5cMk-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;" target="S5L19QR5KglsOhne5cMk-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
